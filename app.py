@@ -1,7 +1,7 @@
 # Run with: streamlit run app.py
 #
 #[DEPLOY]
-# Link: [PASTE YOUR STREAMLIT COMMUNITY CLOUD LINK HERE]
+# Link: https://clean-cup-nyc.streamlit.app
 #
 # How I handled deployment issues:
 # - Files: I used Path(__file__).parent to build the path to data/, so the CSV is found
