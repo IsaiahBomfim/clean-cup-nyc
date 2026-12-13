@@ -1,0 +1,8 @@
+# Streamlit's built-in theme (sliders, toggles, checkboxes, links).
+# Keep these in step with the THEME dictionary at the top of app.py.
+[theme]
+base = "light"
+primaryColor = "#B5562E"
+backgroundColor = "#FBF7F1"
+secondaryBackgroundColor = "#F1E8DC"
+textColor = "#2E2620"
